@@ -18,3 +18,6 @@
 2. item2
 
 >HTML links are hyperlinks.You can click on a link and jump to another document. When you move the mouse over a link, the mouse arrow will turn into a little hand.
+
+| heading1 | heading2 | heading3 |
+|col1|col2|col3
